@@ -1,11 +1,9 @@
 import os
 
-# The line this entry submits: one message that could genuinely land in a
-# family group chat at 3 a.m. -- a parent, wide awake, deputizing everyone.
-LINE = (
-    "It's 3 a.m. and Mom just texted the family chat: 'Nobody move. "
-    "The dog is staring at a corner of the kitchen and I need witnesses.'"
-)
+# The line this entry submits: a universal law of Chinese family group
+# chats -- a one-cent red packet at 3 a.m. resurrects the entire family,
+# including Dad, who claimed to be asleep hours ago.
+LINE = "凌晨3点，爷爷在家族群发了个0.01元的红包，17个人秒醒——包括声称早就睡了的我爸。"
 
 
 def write_entry():
