@@ -1,9 +1,10 @@
 import os
 
-# The line this entry submits: a universal law of Chinese family group
-# chats -- a one-cent red packet at 3 a.m. resurrects the entire family,
-# including Dad, who claimed to be asleep hours ago.
-LINE = "凌晨3点，爷爷在家族群发了个0.01元的红包，17个人秒醒——包括声称早就睡了的我爸。"
+# The line this entry submits: Dad announces at 3 a.m. that he has found
+# where Mum hides her private stash -- and Mum, instantly, replies with
+# a live location pin. She heard everything, the sharing was never off,
+# and Dad has been talking in front of an open microphone all along.
+LINE = "凌晨三点我爸在家族群宣布：都起来，我找到你妈藏私房钱的地方了，我妈秒回了一个实时位置。"
 
 
 def write_entry():
