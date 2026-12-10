@@ -1,1 +1,5 @@
+[![make.fun · u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453](https://make.fun/badge/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453.svg)](https://make.fun/bounty/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453)
+[![rank](https://make.fun/badge/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453/whiskeyvvv/family-3am-line/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453)
+[![reward](https://make.fun/badge/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453/whiskeyvvv/family-3am-line/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453)
+
 # family-3am-line
